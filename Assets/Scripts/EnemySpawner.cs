@@ -1,9 +1,11 @@
 
 using UnityEngine;
+using TMPro;
 
 public class EnemySpawner : MonoBehaviour
 {
     public GameObject enemyPrefab;
+    public TMP_Text waveText;
 
     public int rows = 3;
     public int columns = 8;
@@ -78,8 +80,22 @@ public class EnemySpawner : MonoBehaviour
 
         speed = 2f + (currentWave - 1) * 0.3f;
 
+        UpdateWaveText();
+
         Debug.Log("WAVE " + currentWave);
     }
+
+  void UpdateWaveText()
+{
+    if (waveText == null)
+    {
+        Debug.LogWarning("Wave Text reference is missing!");
+        return;
+    }
+
+    waveText.text = "WAVE: " + currentWave;
+}
+
 
     void MoveFormation()
     {
