@@ -53,6 +53,12 @@ Starfall/
 4. Select the cloned Starfall folder.
 5. Open the project using the appropriate Unity version.
 
+## 📋 Future Updates
+
+ - Settings
+ - Leaderboard and Highscores
+ - Add Steam Workshop
+
 ## 🎯 Project Goals
 
 - Learn C# programming.
