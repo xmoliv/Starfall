@@ -5,6 +5,6 @@ public class Settings : MonoBehaviour
 {
     public void Settingsbutton()
     {
-        SceneManager.LoadScene("DefaultLevel");
+        SceneManager.LoadScene("SettingsMenu");
     }
 }
